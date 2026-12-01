@@ -258,7 +258,7 @@ ngrok http 8000
 The current public MCP endpoint is:
 
 ```text
-https://ghostlier-adrianna-unsuccinctly.ngrok-free.dev/mcp
+https://<your-full-ngrok-public-end-point-url>/mcp
 ```
 
 This is the endpoint to use when connecting through MCP Inspector or another compatible remote MCP client.
