@@ -897,8 +897,9 @@ async def main():
 
         for _ in range(max_rounds):
             try:
+                print("\nSending request to LLM...", flush=True)
                 response = await acompletion(
-                    model=f"openai/{LLM_MODEL}",
+                    model=LLM_MODEL,
                     api_base=LLM_BASE_URL,
                     api_key=LLM_API_KEY,
                     messages=messages,
@@ -907,6 +908,7 @@ async def main():
                     temperature=0,
                     max_tokens=2048,
                 )
+                print("\nLLM response received!", flush=True)
             except Exception as error:
                 print(f"\nLLM request failed: {error}")
                 print("No further action was taken. Check the model endpoint/key and retry.")

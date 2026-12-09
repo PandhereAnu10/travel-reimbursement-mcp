@@ -374,14 +374,15 @@ It demonstrates the four-sheet workbook structure, employee and travel details, 
 
 ## 14. Demo Recording
 
-A screen recording demonstrates the main reimbursement workflow, MCP tool execution through MCP Inspector, calculator operations, and the generated Excel workbook.
+A screen recording demonstrating the Travel Reimbursement MCP Server, its LLM-powered client, and the reimbursement workflow through user interactions.
 
-**Demo video:** <Add your demo video link here>
+**[▶ Watch the Project Demo](./travel_mcp_demo.mp4)**
+
 
 ---
 
 ## Project Links
 
 - **GitHub Repository:** https://github.com/PandhereAnu10/travel-reimbursement-mcp
-- **Public MCP Endpoint:** https://ghostlier-adrianna-unsuccinctly.ngrok-free.dev/mcp
-- **Demo Recording:** <Add your demo video link here>
+- **Demo Video:** [Watch Demo](./travel_mcp_demo.mp4)
+
